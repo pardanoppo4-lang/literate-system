@@ -10,7 +10,7 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
-      - run: unzip -o ./*.zip -d proyek
+      - run: unzip -o Keytrokes* -d proyek
       - run: cd proyek && sh ./gradlew build
       - uses: actions/upload-artifact@v7
         with:
